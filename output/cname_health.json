@@ -1,6 +1,6 @@
 {
   "version": "v5.0.1",
-  "updated_at": "2026-12-18T20:28:47.914808+00:00",
+  "updated_at": "2026-12-18T23:51:56.948770+00:00",
   "summary": {
     "total_domains": 147,
     "healthy": 144,
@@ -8,7 +8,7 @@
     "dead_or_1034": 3
   },
   "domains": {
-    "console.groq.com": {
+    "wpengine.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -18,7 +18,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "wpengine.com": {
+    "console.groq.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -58,6 +58,16 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
+    "www.umbraco.com": {
+      "carrier": "ct",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
     "www.specialized.com": {
       "carrier": "ct",
       "total_ips": 2,
@@ -69,16 +79,6 @@
       "status": "HEALTHY"
     },
     "www.domain.com": {
-      "carrier": "ct",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
-    "www.umbraco.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -138,7 +138,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.on-running.com": {
+    "www.saucony.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -148,7 +148,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.saucony.com": {
+    "www.on-running.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -188,7 +188,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.foodpanda.my": {
+    "www.selfridges.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -198,7 +198,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.selfridges.com": {
+    "www.foodpanda.my": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -288,16 +288,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.akg.com": {
-      "carrier": "ct",
-      "total_ips": 0,
-      "alive_ips": 0,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "0.0%",
-      "error_1034_rate": "0.0%",
-      "status": "DEAD_OR_1034"
-    },
     "www.casetify.com": {
       "carrier": "ct",
       "total_ips": 2,
@@ -307,6 +297,16 @@
       "alive_rate": "100.0%",
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
+    },
+    "www.akg.com": {
+      "carrier": "ct",
+      "total_ips": 0,
+      "alive_ips": 0,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "0.0%",
+      "error_1034_rate": "0.0%",
+      "status": "DEAD_OR_1034"
     },
     "codecanyon.net": {
       "carrier": "ct",
@@ -371,6 +371,16 @@
     "placeit.net": {
       "carrier": "ct",
       "total_ips": 2,
+      "alive_ips": 1,
+      "error_1034_ips": 1,
+      "timeout_ips": 0,
+      "alive_rate": "50.0%",
+      "error_1034_rate": "50.0%",
+      "status": "HEALTHY"
+    },
+    "www.lululemon.co.jp": {
+      "carrier": "ct",
+      "total_ips": 2,
       "alive_ips": 2,
       "error_1034_ips": 0,
       "timeout_ips": 0,
@@ -388,7 +398,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.lululemon.co.jp": {
+    "www.zendesk.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -399,16 +409,6 @@
       "status": "HEALTHY"
     },
     "www.omnisend.com": {
-      "carrier": "ct",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
-    "www.zendesk.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -468,16 +468,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "cf.877774.xyz": {
-      "carrier": "ct",
-      "total_ips": 12,
-      "alive_ips": 12,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "www.notion.so": {
       "carrier": "ct",
       "total_ips": 0,
@@ -487,6 +477,16 @@
       "alive_rate": "0.0%",
       "error_1034_rate": "0.0%",
       "status": "DEAD_OR_1034"
+    },
+    "cf.877774.xyz": {
+      "carrier": "ct",
+      "total_ips": 12,
+      "alive_ips": 12,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
     },
     "www.canva.com": {
       "carrier": "ct",
@@ -508,16 +508,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.box.com": {
-      "carrier": "ct",
-      "total_ips": 0,
-      "alive_ips": 0,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "0.0%",
-      "error_1034_rate": "0.0%",
-      "status": "DEAD_OR_1034"
-    },
     "substack.com": {
       "carrier": "ct",
       "total_ips": 2,
@@ -527,6 +517,16 @@
       "alive_rate": "100.0%",
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
+    },
+    "www.box.com": {
+      "carrier": "ct",
+      "total_ips": 0,
+      "alive_ips": 0,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "0.0%",
+      "error_1034_rate": "0.0%",
+      "status": "DEAD_OR_1034"
     },
     "wise.com": {
       "carrier": "ct",
@@ -558,16 +558,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "geaerospace.com": {
-      "carrier": "ct",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "just-eat.co.uk": {
       "carrier": "ct",
       "total_ips": 2,
@@ -578,7 +568,27 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
+    "geaerospace.com": {
+      "carrier": "ct",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
     "booth.pm": {
+      "carrier": "ct",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "bolt.eu": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -609,16 +619,6 @@
       "status": "HEALTHY"
     },
     "8card.net": {
-      "carrier": "ct",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
-    "bolt.eu": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -678,6 +678,16 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
+    "kia.com": {
+      "carrier": "ct",
+      "total_ips": 1,
+      "alive_ips": 1,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
     "cal.com": {
       "carrier": "ct",
       "total_ips": 2,
@@ -698,16 +708,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "kia.com": {
-      "carrier": "ct",
-      "total_ips": 1,
-      "alive_ips": 1,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "lovable.dev": {
       "carrier": "ct",
       "total_ips": 2,
@@ -718,7 +718,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "laravel.com": {
+    "neon.tech": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -738,7 +738,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "neon.tech": {
+    "laravel.com": {
       "carrier": "ct",
       "total_ips": 2,
       "alive_ips": 2,
@@ -780,15 +780,15 @@
     },
     "fontawesome.com": {
       "carrier": "ct",
-      "total_ips": 1,
-      "alive_ips": 1,
+      "total_ips": 2,
+      "alive_ips": 2,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "status.discord.com": {
+    "cdn.discordapp.com": {
       "carrier": "cu",
       "total_ips": 5,
       "alive_ips": 5,
@@ -808,7 +808,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "cdn.discordapp.com": {
+    "status.discord.com": {
       "carrier": "cu",
       "total_ips": 5,
       "alive_ips": 5,
@@ -858,20 +858,20 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.kraken.com": {
+    "cf.877771.xyz": {
       "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
+      "total_ips": 4,
+      "alive_ips": 4,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "cf.877771.xyz": {
+    "www.kraken.com": {
       "carrier": "cu",
-      "total_ips": 4,
-      "alive_ips": 4,
+      "total_ips": 2,
+      "alive_ips": 2,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
@@ -908,7 +908,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "moneyforward.com": {
+    "icanhazip.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -918,7 +918,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "icanhazip.com": {
+    "moneyforward.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -938,20 +938,20 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "app.ahrefs.com": {
+    "garmin.com": {
       "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
+      "total_ips": 1,
+      "alive_ips": 1,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "garmin.com": {
+    "app.ahrefs.com": {
       "carrier": "cu",
-      "total_ips": 1,
-      "alive_ips": 1,
+      "total_ips": 2,
+      "alive_ips": 2,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
@@ -978,16 +978,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "bluearchive.nexon.com": {
-      "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "kakaku.com": {
       "carrier": "cu",
       "total_ips": 2,
@@ -998,7 +988,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "ff.garena.com": {
+    "bluearchive.nexon.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1018,7 +1008,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "about.starbucks.com": {
+    "ff.garena.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1029,6 +1019,26 @@
       "status": "HEALTHY"
     },
     "global.oliveyoung.com": {
+      "carrier": "cu",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "about.starbucks.com": {
+      "carrier": "cu",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "beehiiv.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1058,30 +1068,10 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "beehiiv.com": {
-      "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "chess.com": {
       "carrier": "cu",
       "total_ips": 5,
       "alive_ips": 5,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
-    "hpanel.hostinger.com": {
-      "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
       "error_1034_ips": 0,
       "timeout_ips": 0,
       "alive_rate": "100.0%",
@@ -1099,6 +1089,16 @@
       "status": "HEALTHY"
     },
     "ftmo.com": {
+      "carrier": "cu",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "hpanel.hostinger.com": {
       "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1168,16 +1168,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "stockx.com": {
-      "carrier": "cu",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "risk.lexisnexis.com": {
       "carrier": "cu",
       "total_ips": 2,
@@ -1188,18 +1178,8 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.alchemy.com": {
-      "carrier": "cm",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
-    "www.rhbgroup.com": {
-      "carrier": "cm",
+    "stockx.com": {
+      "carrier": "cu",
       "total_ips": 2,
       "alive_ips": 2,
       "error_1034_ips": 0,
@@ -1228,7 +1208,17 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "mailersend.com": {
+    "www.alchemy.com": {
+      "carrier": "cm",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "www.rhbgroup.com": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1248,7 +1238,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.buy123.com.tw": {
+    "mailersend.com": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1258,7 +1248,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.amiami.jp": {
+    "www.buy123.com.tw": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1279,6 +1269,16 @@
       "status": "HEALTHY"
     },
     "store.ubi.com": {
+      "carrier": "cm",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "www.amiami.jp": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1348,7 +1348,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.propertyguru.com.sg": {
+    "www.garmin.co.jp": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1358,7 +1358,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.garmin.co.jp": {
+    "www.propertyguru.com.sg": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1378,7 +1378,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.xendit.co": {
+    "www.foodpanda.sg": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1388,7 +1388,7 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.foodpanda.sg": {
+    "www.xendit.co": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
@@ -1428,16 +1428,6 @@
       "error_1034_rate": "0.0%",
       "status": "HEALTHY"
     },
-    "www.ssense.com": {
-      "carrier": "cm",
-      "total_ips": 2,
-      "alive_ips": 2,
-      "error_1034_ips": 0,
-      "timeout_ips": 0,
-      "alive_rate": "100.0%",
-      "error_1034_rate": "0.0%",
-      "status": "HEALTHY"
-    },
     "www.garmin.co.kr": {
       "carrier": "cm",
       "total_ips": 2,
@@ -1449,6 +1439,16 @@
       "status": "HEALTHY"
     },
     "www.algolia.com": {
+      "carrier": "cm",
+      "total_ips": 2,
+      "alive_ips": 2,
+      "error_1034_ips": 0,
+      "timeout_ips": 0,
+      "alive_rate": "100.0%",
+      "error_1034_rate": "0.0%",
+      "status": "HEALTHY"
+    },
+    "www.ssense.com": {
       "carrier": "cm",
       "total_ips": 2,
       "alive_ips": 2,
