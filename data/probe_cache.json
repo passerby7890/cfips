@@ -654,14 +654,6 @@
     "source": "globalping",
     "colo": ""
   },
-  "2606:4700:8cab::/48|cm": {
-    "country": "US",
-    "ms": 136.5,
-    "loss": 0.0,
-    "ts": 1798019411.2685614,
-    "source": "globalping",
-    "colo": ""
-  },
   "162.159.236.0/24|ct": {
     "country": "US",
     "ms": 164.4,
@@ -699,14 +691,6 @@
     "ms": 194.9,
     "loss": 0.0,
     "ts": 1798188640.4188797,
-    "source": "globalping",
-    "colo": ""
-  },
-  "172.64.235.0/24|ct": {
-    "country": "US",
-    "ms": 166.0,
-    "loss": 10.0,
-    "ts": 1798045221.7856817,
     "source": "globalping",
     "colo": ""
   },
@@ -790,14 +774,6 @@
     "source": "globalping",
     "colo": ""
   },
-  "2a06:98c1:3110::/48|cu": {
-    "country": "US",
-    "ms": 259.4,
-    "loss": 0.0,
-    "ts": 1798019388.0393245,
-    "source": "globalping",
-    "colo": ""
-  },
   "104.17.148.0/24|cu": {
     "country": "US",
     "ms": 182.0,
@@ -835,13 +811,6 @@
     "ts": 1798164405.3965123,
     "source": "globalping",
     "colo": "SIN"
-  },
-  "104.17.212.0/24|cm": {
-    "country": "HK",
-    "ms": 90.0,
-    "loss": 0.0,
-    "ts": 1798018971.5890155,
-    "source": "wetest"
   },
   "172.64.159.0/24|ct": {
     "country": "SG",
@@ -936,13 +905,6 @@
     "source": "globalping",
     "colo": ""
   },
-  "104.17.129.0/24|cu": {
-    "country": "US",
-    "ms": 190.0,
-    "loss": 0.0,
-    "ts": 1798018971.5891528,
-    "source": "wetest"
-  },
   "104.18.47.0/24|ct": {
     "country": "SG",
     "ms": 97.0,
@@ -1014,86 +976,12 @@
     "source": "globalping",
     "colo": ""
   },
-  "104.17.98.0/24|cm": {
-    "country": "HK",
-    "ms": 42.0,
-    "loss": 0.0,
-    "ts": 1798018971.5889819,
-    "source": "wetest"
-  },
-  "104.17.55.0/24|cm": {
-    "country": "HK",
-    "ms": 47.6,
-    "loss": 0.0,
-    "ts": 1798019344.0689147,
-    "source": "globalping",
-    "colo": "HKG"
-  },
-  "104.18.46.0/24|cm": {
-    "country": "HK",
-    "ms": 76.0,
-    "loss": 0.0,
-    "ts": 1798018971.589055,
-    "source": "wetest"
-  },
-  "104.18.37.0/24|cm": {
-    "country": "US",
-    "ms": 203.0,
-    "loss": 0.0,
-    "ts": 1798018971.5890732,
-    "source": "wetest"
-  },
-  "104.17.149.0/24|cu": {
-    "country": "US",
-    "ms": 141.0,
-    "loss": 0.0,
-    "ts": 1798018971.5890918,
-    "source": "wetest"
-  },
   "104.17.249.0/24|cu": {
     "country": "US",
     "ms": 183.0,
     "loss": 0.0,
     "ts": 1798077902.6177392,
     "source": "wetest"
-  },
-  "104.17.191.0/24|cu": {
-    "country": "US",
-    "ms": 158.0,
-    "loss": 0.0,
-    "ts": 1798018971.5891685,
-    "source": "wetest"
-  },
-  "104.18.43.0/24|ct": {
-    "country": "SG",
-    "ms": 95.0,
-    "loss": 0.0,
-    "ts": 1798018971.5891836,
-    "source": "wetest"
-  },
-  "141.101.90.0/24|ct": {
-    "country": "US",
-    "ms": 156.0,
-    "loss": 0.0,
-    "ts": 1798019261.9978585,
-    "source": "globalping",
-    "colo": ""
-  },
-  "172.66.141.0/24|ct": {
-    "country": "US",
-    "ms": 218.6,
-    "loss": 0.0,
-    "ts": 1798019262.6224446,
-    "source": "globalping",
-    "colo": ""
-  },
-  "172.64.67.0/24|cu": {
-    "country": "US",
-    "ms": 181.7,
-    "loss": 0.0,
-    "ts": 1798019306.4242039,
-    "source": "globalping",
-    "colo": "LAX"
   },
   "162.159.236.0/24|cm": {
     "country": "US",
@@ -1111,51 +999,11 @@
     "source": "globalping",
     "colo": "LHR"
   },
-  "141.101.120.0/24|cm": {
-    "country": "HK",
-    "ms": 77.8,
-    "loss": 0.0,
-    "ts": 1798019344.0200021,
-    "source": "globalping",
-    "colo": "HKG"
-  },
-  "188.114.96.0/24|cm": {
-    "country": "US",
-    "ms": 177.4,
-    "loss": 0.0,
-    "ts": 1798019349.6271489,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:9ad0::/48|cu": {
-    "country": "US",
-    "ms": 301.7,
-    "loss": 0.0,
-    "ts": 1798019388.0384018,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:9ae9::/48|cu": {
-    "country": "US",
-    "ms": 279.8,
-    "loss": 0.0,
-    "ts": 1798019391.8747697,
-    "source": "globalping",
-    "colo": ""
-  },
   "2606:4700:8d91::/48|cu": {
     "country": "US",
     "ms": 282.3,
     "loss": 0.0,
     "ts": 1798188682.8917222,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:9ae0::/48|cu": {
-    "country": "US",
-    "ms": 320.3,
-    "loss": 0.0,
-    "ts": 1798019395.753292,
     "source": "globalping",
     "colo": ""
   },
@@ -1175,158 +1023,12 @@
     "source": "globalping",
     "colo": ""
   },
-  "2a06:98c1:3109::/48|cm": {
-    "country": "US",
-    "ms": 197.6,
-    "loss": 40.0,
-    "ts": 1798019418.9460688,
-    "source": "globalping",
-    "colo": ""
-  },
-  "104.17.126.0/24|cm": {
-    "country": "HK",
-    "ms": 151.0,
-    "loss": 0.0,
-    "ts": 1798045049.0570717,
-    "source": "wetest"
-  },
-  "104.26.5.0/24|cm": {
-    "country": "US",
-    "ms": 204.0,
-    "loss": 0.0,
-    "ts": 1798045049.0571084,
-    "source": "wetest"
-  },
-  "104.18.22.0/24|cu": {
-    "country": "HK",
-    "ms": 202.0,
-    "loss": 0.0,
-    "ts": 1798045049.0571518,
-    "source": "wetest"
-  },
-  "172.67.73.0/24|cu": {
-    "country": "HK",
-    "ms": 181.0,
-    "loss": 0.0,
-    "ts": 1798045049.057172,
-    "source": "wetest"
-  },
-  "104.17.128.0/24|cu": {
-    "country": "US",
-    "ms": 198.0,
-    "loss": 0.0,
-    "ts": 1798045049.0571892,
-    "source": "wetest"
-  },
-  "104.18.21.0/24|cu": {
-    "country": "HK",
-    "ms": 193.0,
-    "loss": 0.0,
-    "ts": 1798045049.0572045,
-    "source": "wetest"
-  },
   "104.18.44.0/24|ct": {
     "country": "SG",
     "ms": 97.0,
     "loss": 0.0,
     "ts": 1798164023.5672789,
     "source": "wetest"
-  },
-  "172.66.206.0/24|cm": {
-    "country": "HK",
-    "ms": 78.2,
-    "loss": 0.0,
-    "ts": 1798045318.8692424,
-    "source": "globalping",
-    "colo": "HKG"
-  },
-  "172.67.112.0/24|cm": {
-    "country": "US",
-    "ms": 221.1,
-    "loss": 0.0,
-    "ts": 1798045319.9146557,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2a06:98c1:3121::/48|cm": {
-    "country": "US",
-    "ms": 201.5,
-    "loss": 0.0,
-    "ts": 1798045386.9847174,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:29::/48|cm": {
-    "country": "US",
-    "ms": 193.6,
-    "loss": 0.0,
-    "ts": 1798045383.701025,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:ff00::/48|ct": {
-    "country": "JP",
-    "ms": 69.9,
-    "loss": 0.0,
-    "ts": 1798045346.410899,
-    "source": "globalping",
-    "colo": "NRT"
-  },
-  "2606:4700:9ad2::/48|cu": {
-    "country": "US",
-    "ms": 256.4,
-    "loss": 0.0,
-    "ts": 1798045360.8556614,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:8d9b::/48|cu": {
-    "country": "US",
-    "ms": 255.4,
-    "loss": 0.0,
-    "ts": 1798045365.1572719,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:8dd1::/48|cu": {
-    "country": "US",
-    "ms": 272.5,
-    "loss": 0.0,
-    "ts": 1798045364.229215,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:9760::/48|cu": {
-    "country": "US",
-    "ms": 245.3,
-    "loss": 0.0,
-    "ts": 1798045368.580341,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:8de9::/48|cm": {
-    "country": "US",
-    "ms": 197.6,
-    "loss": 0.0,
-    "ts": 1798045380.2528973,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:8dd7::/48|cm": {
-    "country": "US",
-    "ms": 163.6,
-    "loss": 20.0,
-    "ts": 1798045380.253723,
-    "source": "globalping",
-    "colo": ""
-  },
-  "2606:4700:8d7c::/48|cm": {
-    "country": "US",
-    "ms": 191.4,
-    "loss": 20.0,
-    "ts": 1798045384.5276194,
-    "source": "globalping",
-    "colo": ""
   },
   "104.17.157.0/24|cm": {
     "country": "HK",
@@ -1522,9 +1224,9 @@
   },
   "104.17.159.0/24|cu": {
     "country": "US",
-    "ms": 149.0,
+    "ms": 131.0,
     "loss": 0.0,
-    "ts": 1798077902.617724,
+    "ts": 1798233921.8253562,
     "source": "wetest"
   },
   "172.64.232.0/24|ct": {
@@ -1560,12 +1262,11 @@
     "colo": "LAX"
   },
   "172.64.156.0/24|cm": {
-    "country": "US",
-    "ms": 94.8,
+    "country": "HK",
+    "ms": 55.0,
     "loss": 0.0,
-    "ts": 1798078322.237943,
-    "source": "globalping",
-    "colo": ""
+    "ts": 1798233921.825278,
+    "source": "wetest"
   },
   "2606:4700:9762::/48|cu": {
     "country": "US",
@@ -2334,5 +2035,75 @@
     "ts": 1798188711.8807468,
     "source": "globalping",
     "colo": ""
+  },
+  "104.16.250.0/24|cm": {
+    "country": "HK",
+    "ms": 50.0,
+    "loss": 0.0,
+    "ts": 1798233921.8252156,
+    "source": "wetest"
+  },
+  "104.17.108.0/24|cm": {
+    "country": "HK",
+    "ms": 29.0,
+    "loss": 0.0,
+    "ts": 1798233921.8252487,
+    "source": "wetest"
+  },
+  "104.17.25.0/24|cm": {
+    "country": "HK",
+    "ms": 66.0,
+    "loss": 0.0,
+    "ts": 1798233921.825297,
+    "source": "wetest"
+  },
+  "104.16.159.0/24|cm": {
+    "country": "HK",
+    "ms": 66.0,
+    "loss": 0.0,
+    "ts": 1798233921.825314,
+    "source": "wetest"
+  },
+  "172.64.147.0/24|cu": {
+    "country": "US",
+    "ms": 187.0,
+    "loss": 0.0,
+    "ts": 1798233921.8253329,
+    "source": "wetest"
+  },
+  "104.17.131.0/24|cu": {
+    "country": "US",
+    "ms": 135.0,
+    "loss": 0.0,
+    "ts": 1798233921.8253796,
+    "source": "wetest"
+  },
+  "104.19.92.0/24|cu": {
+    "country": "US",
+    "ms": 169.0,
+    "loss": 0.0,
+    "ts": 1798233921.825397,
+    "source": "wetest"
+  },
+  "104.17.51.0/24|cu": {
+    "country": "US",
+    "ms": 193.0,
+    "loss": 0.0,
+    "ts": 1798233921.8254123,
+    "source": "wetest"
+  },
+  "172.64.157.0/24|ct": {
+    "country": "SG",
+    "ms": 97.0,
+    "loss": 0.0,
+    "ts": 1798233921.8254435,
+    "source": "wetest"
+  },
+  "2606:4700:4700::/48|ct": {
+    "country": "SG",
+    "ms": 64.0,
+    "loss": 0.0,
+    "ts": 1798234205.6057498,
+    "source": "wetest"
   }
 }
